@@ -30,7 +30,6 @@
         email: "Occupations@apples.com",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         location: "San Francisco, USA",
-        pantry: [1, 2],
         groceries: [2],
         saved_recipes: [],
         authored_recipes: [14]
@@ -43,7 +42,6 @@
         email: "fences@micro.com",
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
         location: "Seattle, USA",
-        pantry: [2, 3],
         groceries: [1],
         saved_recipes: [],
         authored_recipes: []
@@ -86,7 +84,6 @@
       email: "lightning@jousters.com"
       img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
       location: "San Diego, USA",
-      pantry: [1, 2, 3],
       groceries: [1, 2, 3],
       saved_recipes: [14],
       authored_recipes: []
