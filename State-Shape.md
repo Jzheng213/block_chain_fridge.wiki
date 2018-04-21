@@ -30,6 +30,7 @@
         email: "Occupations@apples.com",
         img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
         location: "San Francisco, USA",
+        pantry: [1, 2],
         groceries: [2],
         saved_recipes: [],
         authored_recipes: [14]
@@ -46,6 +47,18 @@
         saved_recipes: [],
         authored_recipes: []
       },
+      21: {
+        id: 21,
+        username: "LTomlinson",
+        first_name: "LaDamian",
+        last_name: "Tomlinson",
+        email: "lightning@jousters.com"
+        img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
+        location: "San Diego, USA",
+        groceries: [1, 2, 3],
+        saved_recipes: [14],
+        authored_recipes: []
+      }
     },
     pantries: {
       1: {
@@ -60,8 +73,8 @@
         id: 14,
         author_id: 11,
         img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        directions: "First put an egg into a cup...",
         ingredients: [1, 2],
-        directions: "First put an egg into a cup..."
       }
     },
     
@@ -76,18 +89,7 @@
     recipe_form: ["Please complete required fields"],
   },
   session: {
-    currentUser: {
-      id: 21,
-      username: "LTomlinson",
-      first_name: "LaDamian",
-      last_name: "Tomlinson",
-      email: "lightning@jousters.com"
-      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
-      location: "San Diego, USA",
-      groceries: [1, 2, 3],
-      saved_recipes: [14],
-      authored_recipes: []
-    }
+    currentUser: 21,
   }
 }
 ```
