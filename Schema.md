@@ -1,9 +1,10 @@
-*Main Tables
+#Main Tables
 
-** Users:
+## Users:
 
-|---------------|---------------|---------------|
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.string | email | null: false |
 | t.string | first_name | null: false |
@@ -12,9 +13,10 @@
 | t.string | session_token | null: false |
 | t.string | location | null: false |
 
-** Ingredients:
-|---------------|---------------|---------------|
+## Ingredients:
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.string | name | null: false |
 | t.string | description |         |
@@ -23,17 +25,19 @@
 | t.integer | "image_file_size" |
 
 
-** Recipe:
-|---------------|---------------|---------------|
+## Recipe:
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.integer | author_id | ok to be null |
 | t.string| name | null: false|
 | t.string | directions | null: false |
 
-** Pantry:
-|---------------|---------------|---------------|
+## Pantry:
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.integer | user_id | null: false |
 | t.string | name | null: false |
@@ -41,15 +45,17 @@
 
 
 
-** GroceryList:
-|---------------|---------------|---------------|
+## GroceryList:
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.integer | user_id | null: false |
 
-** Ingredient-list
-|------------|------------|---------------|
+## Ingredient-list
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer | id | null: false |
 | t.integer | ingredient_id | null: false |
 | t.integer | list_id | polymorphic: true, null: false |
@@ -57,11 +63,12 @@
 
 -----------------------------------
 
-* Join Tables
+# Join Tables
 
-** Saved Recipes:
-|---------------|---------------|---------------|
+## Saved Recipes:
+
 | *type* | *label* | *conditions* |
+|---------------|---------------|---------------|
 | t.integer |  id  | null: false |
 | t.integer | user_id | null: false |
 | t.integer | recipe_id | null: false |
